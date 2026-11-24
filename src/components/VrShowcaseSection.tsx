@@ -1,4 +1,14 @@
-import { ArrowRight, Code2, Cpu, Glasses, Hand, Layers3, ShieldCheck } from 'lucide-react';
+import {
+  ArrowDown,
+  ArrowRight,
+  BrainCircuit,
+  Code2,
+  Cpu,
+  Glasses,
+  Hand,
+  Layers3,
+  ShieldCheck,
+} from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
 import type { ClassroomScenarioId } from '../three/classroomSceneBuilder';
 
@@ -6,6 +16,27 @@ interface VrShowcaseSectionProps {
   onEnterClassroom: (scenario?: ClassroomScenarioId) => void;
   onOpenUnitySpecs: () => void;
 }
+
+const BRIDGE_PILLARS = [
+  {
+    icon: Layers3,
+    title: 'Aula 3D y WebXR',
+    detail: 'Sala navegable con 5 estaciones interactivas',
+    accentClass: 'text-[#22D3EE]',
+  },
+  {
+    icon: BrainCircuit,
+    title: 'Inteligencia artificial',
+    detail: 'Asistente guiado local y laboratorio de prompts',
+    accentClass: 'text-[#A78BFA]',
+  },
+  {
+    icon: Glasses,
+    title: 'Meta Quest 3S',
+    detail: 'Detección real WebXR y arquitectura Unity 6',
+    accentClass: 'text-[#38BDF8]',
+  },
+];
 
 const VR_PILLAR_HIGHLIGHTS: {
   scenario: ClassroomScenarioId;
@@ -23,7 +54,7 @@ const VR_PILLAR_HIGHLIGHTS: {
     scenario: 'ai',
     icon: Cpu,
     title: 'Asistente IA local',
-    text: 'Tres preguntas preparadas con explicación clara, ejemplo cotidiano y comprobación.',
+    text: 'Tres preguntas preparadas con explicación clara, ejemplo cotidiano y laboratorio de prompts.',
   },
   {
     scenario: 'cybersecurity',
@@ -35,7 +66,7 @@ const VR_PILLAR_HIGHLIGHTS: {
     scenario: 'explorer3d',
     icon: Hand,
     title: 'Ordenador 3D interactivo',
-    text: 'Explora CPU, RAM, almacenamiento y placa base con rotación, zoom y reto final.',
+    text: 'Explora CPU, RAM, almacenamiento y placa base con despiece 3D, rotación, zoom y reto final.',
   },
 ];
 
@@ -46,14 +77,58 @@ export function VrShowcaseSection({
   return (
     <section
       id="experiencia-vr"
-      className="techlearn-vr-gradient relative overflow-hidden border-b border-white/10 py-16 text-white sm:py-24"
+      className="techlearn-vr-gradient relative pb-20 pt-2 text-white sm:pb-28 sm:pt-4"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      {/* Puente visual solapado sobre la línea divisoria (mitad fondo claro / mitad fondo oscuro) */}
+      <div className="relative z-20 mx-auto -mt-14 max-w-6xl px-4 sm:-mt-16 sm:px-6 lg:px-8">
+        <div className="rounded-2xl border border-white/15 bg-[#0B162C]/96 p-4 shadow-2xl shadow-[#070F1F]/45 sm:p-5">
+          <div className="grid grid-cols-1 gap-4 divide-y divide-white/10 md:grid-cols-3 md:divide-x md:divide-y-0">
+            {BRIDGE_PILLARS.map((pillar, idx) => {
+              const Icon = pillar.icon;
+              return (
+                <div
+                  key={pillar.title}
+                  className={`flex items-center gap-3.5 ${
+                    idx > 0 ? 'pt-3.5 md:pl-5 md:pt-0' : ''
+                  }`}
+                >
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[#070F1F]">
+                    <Icon className={`h-5 w-5 ${pillar.accentClass}`} aria-hidden="true" />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="font-display text-sm font-bold text-white">{pillar.title}</p>
+                    <p className="mt-0.5 text-xs text-slate-300">{pillar.detail}</p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Indicador interactivo de continuidad hacia el contenido 3D */}
+        <div className="mt-4 flex justify-center">
+          <a
+            href="#aula-vr-contenido"
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#22D3EE]/35 bg-[#070F1F]/90 px-4 py-1.5 text-xs font-semibold text-cyan-200 shadow-lg transition-colors hover:border-[#22D3EE]/70 hover:bg-[#0E1E3A] hover:text-white"
+          >
+            <span>Explorar experiencia 3D</span>
+            <ArrowDown className="h-3.5 w-3.5 text-[#22D3EE]" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+
+      {/* Contenido principal conectado visualmente bajo el puente */}
+      <div
+        id="aula-vr-contenido"
+        className="relative z-10 mx-auto mt-10 max-w-7xl px-4 sm:mt-12 sm:px-6 lg:px-8"
+      >
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-3xl">
             <p className="text-sm font-medium text-[#22D3EE]">
               <span>Experiencia principal · Aula TechLearn 360</span>
-              <span className="mx-2 text-white/30" aria-hidden="true">·</span>
+              <span className="mx-2 text-white/30" aria-hidden="true">
+                ·
+              </span>
               <span className="text-slate-300">Entorno 3D web preparado para Meta Quest 3S</span>
             </p>
 
@@ -68,7 +143,7 @@ export function VrShowcaseSection({
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
+          <div className="flex shrink-0 flex-wrap items-center gap-3">
             <button
               type="button"
               onClick={() => onEnterClassroom('classroom')}
@@ -94,7 +169,7 @@ export function VrShowcaseSection({
           <div className="relative aspect-[16/9] max-h-[470px] w-full overflow-hidden">
             <img
               src={SITE_CONFIG.assets.metaQuestClassroom}
-              alt="Vista previa del Aula TechLearn 360 en realidad virtual con paneles holográficos interactivos"
+              alt="Vista previa del Aula TechLearn 360 en realidad virtual con estaciones interactivas"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover"
             />
@@ -142,7 +217,7 @@ export function VrShowcaseSection({
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-300">{item.text}</p>
                 <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#22D3EE] transition-transform group-hover:translate-x-0.5">
-                  Abrir demostración
+                  Abrir estación
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </span>
               </button>
@@ -163,6 +238,23 @@ export function VrShowcaseSection({
             </p>
           </div>
         </div>
+      </div>
+
+      {/* Transición curva inferior suave hacia la sección clara de Soluciones (#F4F7FB) */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 overflow-hidden leading-none"
+      >
+        <svg
+          viewBox="0 0 1440 64"
+          preserveAspectRatio="none"
+          className="block h-10 w-full sm:h-14"
+        >
+          <path
+            d="M0,12 C480,58 960,58 1440,12 L1440,64 L0,64 Z"
+            fill="#F4F7FB"
+          />
+        </svg>
       </div>
     </section>
   );

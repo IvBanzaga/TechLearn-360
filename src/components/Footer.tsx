@@ -11,8 +11,29 @@ export function Footer({ onOpenLegal, onOpenVrDemo }: FooterProps) {
   const activeSocials = SITE_CONFIG.socialLinks.filter((item) => item.enabled);
 
   return (
-    <footer className="bg-[#070F1F] text-slate-300">
-      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <footer className="relative bg-[#070F1F] text-slate-300">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none -mt-px overflow-hidden bg-[#F4F7FB] leading-none"
+      >
+        <svg
+          viewBox="0 0 1440 48"
+          preserveAspectRatio="none"
+          className="block h-8 w-full sm:h-11"
+        >
+          <path
+            d="M0,36 C480,2 960,2 1440,36 L1440,48 L0,48 Z"
+            fill="#070F1F"
+          />
+          <path
+            d="M0,36 C480,2 960,2 1440,36"
+            fill="none"
+            stroke="rgba(34, 211, 238, 0.22)"
+            strokeWidth="1.25"
+          />
+        </svg>
+      </div>
+      <div className="mx-auto max-w-7xl px-4 pb-16 pt-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <BrandLogo variant="dark" size="md" />

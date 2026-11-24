@@ -1,6 +1,7 @@
 import { ArrowRight, BrainCircuit, MessageSquareText, ShieldCheck, Sliders } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { MediaFrame } from './MediaFrame';
+import { SectionTransition } from './SectionTransition';
 
 interface AiHighlightSectionProps {
   onOpenAiInClassroom: () => void;
@@ -31,9 +32,9 @@ export function AiHighlightSection({ onOpenAiInClassroom }: AiHighlightSectionPr
   return (
     <section
       id="inteligencia-artificial"
-      className="border-y border-slate-200/70 bg-[#F4F7FB] py-20 sm:py-24"
+      className="techlearn-surface-ai relative"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 pb-14 pt-12 sm:px-6 sm:pb-16 sm:pt-16 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-6">
             <div className="inline-flex items-center gap-2 text-sm font-semibold text-[#7C3AED]">
@@ -105,6 +106,12 @@ export function AiHighlightSection({ onOpenAiInClassroom }: AiHighlightSectionPr
           </div>
         </div>
       </div>
+
+      <SectionTransition
+        toColor="#FFFFFF"
+        variant="curve-down"
+        strokeColor="rgba(6, 182, 212, 0.16)"
+      />
     </section>
   );
 }

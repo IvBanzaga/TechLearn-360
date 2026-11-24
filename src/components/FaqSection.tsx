@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { FAQ_ITEMS } from '../data/landingContent';
+import { SectionTransition } from './SectionTransition';
 
 export function FaqSection() {
   const [openId, setOpenId] = useState<string | null>(FAQ_ITEMS[0].id);
@@ -10,8 +11,8 @@ export function FaqSection() {
   };
 
   return (
-    <section id="faq" className="bg-white py-20 sm:py-24">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+    <section id="faq" className="relative bg-white">
+      <div className="mx-auto max-w-4xl px-4 pb-14 pt-10 sm:px-6 sm:pb-16 sm:pt-14 lg:px-8">
         <div className="max-w-2xl">
           <p className="text-sm font-semibold text-[#2563EB]">Preguntas frecuentes</p>
           <h2 className="mt-3 text-balance font-display text-3xl font-bold tracking-tight text-[#0B162C] sm:text-4xl">
@@ -59,6 +60,12 @@ export function FaqSection() {
           })}
         </div>
       </div>
+
+      <SectionTransition
+        toColor="#F4F7FB"
+        variant="curve-up"
+        strokeColor="rgba(37, 99, 235, 0.12)"
+      />
     </section>
   );
 }

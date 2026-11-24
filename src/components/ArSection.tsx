@@ -3,6 +3,7 @@ import { Cpu, Globe, MonitorCog, ShieldAlert, ArrowRight } from 'lucide-react';
 import { AR_EXAMPLES } from '../data/landingContent';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { MediaFrame } from './MediaFrame';
+import { SectionTransition } from './SectionTransition';
 
 interface ArSectionProps {
   onOpenVrDemo: () => void;
@@ -15,8 +16,8 @@ export function ArSection({ onOpenVrDemo }: ArSectionProps) {
   const current = AR_EXAMPLES[activeIndex];
 
   return (
-    <section id="realidad-aumentada" className="bg-white py-20 sm:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section id="realidad-aumentada" className="techlearn-surface-ar relative">
+      <div className="mx-auto max-w-7xl px-4 pb-14 pt-12 sm:px-6 sm:pb-16 sm:pt-16 lg:px-8">
         <div className="max-w-3xl">
           <p className="text-sm font-semibold text-[#0891B2]">
             Experiencia con realidad aumentada
@@ -117,6 +118,12 @@ export function ArSection({ onOpenVrDemo }: ArSectionProps) {
           </div>
         </div>
       </div>
+
+      <SectionTransition
+        toColor="#F4F7FB"
+        variant="tilt-right"
+        strokeColor="rgba(37, 99, 235, 0.12)"
+      />
     </section>
   );
 }

@@ -10,6 +10,7 @@ import {
   Clock,
 } from 'lucide-react';
 import { SOLUTIONS, type SolutionCardData } from '../data/landingContent';
+import { SectionTransition } from './SectionTransition';
 
 interface SolutionsSectionProps {
   onConsultPlan: (serviceName: string) => void;
@@ -49,8 +50,8 @@ export function SolutionsSection({ onConsultPlan }: SolutionsSectionProps) {
   const [selectedSolution, setSelectedSolution] = useState<SolutionCardData | null>(null);
 
   return (
-    <section id="soluciones" className="border-y border-slate-200/70 bg-[#F4F7FB] py-20 sm:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section id="soluciones" className="techlearn-surface-soft relative">
+      <div className="mx-auto max-w-7xl px-4 pb-14 pt-12 sm:px-6 sm:pb-16 sm:pt-16 lg:px-8">
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="text-sm font-semibold text-[#2563EB]">Nuestras soluciones</p>
@@ -108,6 +109,12 @@ export function SolutionsSection({ onConsultPlan }: SolutionsSectionProps) {
           })}
         </div>
       </div>
+
+      <SectionTransition
+        toColor="#FFFFFF"
+        variant="curve-down"
+        strokeColor="rgba(37, 99, 235, 0.11)"
+      />
 
       {selectedSolution && (
         <div

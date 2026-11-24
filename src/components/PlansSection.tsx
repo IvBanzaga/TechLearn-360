@@ -1,5 +1,6 @@
 import { Check } from 'lucide-react';
 import { SUBSCRIPTION_PLANS } from '../data/landingContent';
+import { SectionTransition } from './SectionTransition';
 
 interface PlansSectionProps {
   onSelectPlan: (serviceName: string) => void;
@@ -7,8 +8,8 @@ interface PlansSectionProps {
 
 export function PlansSection({ onSelectPlan }: PlansSectionProps) {
   return (
-    <section id="planes" className="bg-white py-20 sm:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section id="planes" className="techlearn-surface-plans relative">
+      <div className="mx-auto max-w-7xl px-4 pb-14 pt-10 sm:px-6 sm:pb-16 sm:pt-14 lg:px-8">
         <div className="max-w-3xl">
           <p className="text-sm font-semibold text-[#2563EB]">Modelo de suscripción</p>
           <h2 className="mt-3 text-balance font-display text-3xl font-bold tracking-tight text-[#0B162C] sm:text-4xl">
@@ -97,6 +98,12 @@ export function PlansSection({ onSelectPlan }: PlansSectionProps) {
           })}
         </div>
       </div>
+
+      <SectionTransition
+        toColor="#F4F7FB"
+        variant="tilt-left"
+        strokeColor="rgba(124, 58, 237, 0.12)"
+      />
     </section>
   );
 }

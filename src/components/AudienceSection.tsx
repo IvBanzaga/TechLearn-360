@@ -11,7 +11,7 @@ const PROFILE_ICONS = {
 
 export function AudienceSection() {
   return (
-    <section className="border-y border-slate-200/70 bg-[#F4F7FB] py-20 sm:py-24">
+    <section className="techlearn-fade-soft-to-white relative pb-16 pt-12 sm:pb-20 sm:pt-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <p className="text-sm font-semibold text-[#2563EB]">Público objetivo</p>

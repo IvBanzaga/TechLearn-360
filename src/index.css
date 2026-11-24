@@ -25,6 +25,7 @@
   html {
     font-family: var(--font-sans);
     scroll-padding-top: 5rem;
+    scroll-behavior: smooth;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -33,15 +34,55 @@
 }
 
 .techlearn-hero-gradient {
-  background: radial-gradient(circle at 82% 18%, rgba(6, 182, 212, 0.12), transparent 46%),
-    radial-gradient(circle at 12% 80%, rgba(37, 99, 235, 0.08), transparent 45%),
-    linear-gradient(180deg, #FFFFFF 0%, #F4F7FB 100%);
+  background: radial-gradient(circle at 82% 18%, rgba(6, 182, 212, 0.13), transparent 46%),
+    radial-gradient(circle at 12% 78%, rgba(37, 99, 235, 0.08), transparent 45%),
+    linear-gradient(180deg, #FFFFFF 0%, #F4F7FB 72%, #E6EFFA 100%);
 }
 
 .techlearn-vr-gradient {
-  background: radial-gradient(circle at 75% 22%, rgba(6, 182, 212, 0.16), transparent 42%),
-    radial-gradient(circle at 18% 78%, rgba(124, 58, 237, 0.15), transparent 44%),
-    linear-gradient(160deg, #070F1F 0%, #0B162C 52%, #132342 100%);
+  background: radial-gradient(ellipse 68% 30% at 50% 0%, rgba(6, 182, 212, 0.22), rgba(37, 99, 235, 0.09) 48%, transparent 78%),
+    radial-gradient(circle at 80% 28%, rgba(6, 182, 212, 0.14), transparent 42%),
+    radial-gradient(circle at 16% 78%, rgba(124, 58, 237, 0.14), transparent 44%),
+    linear-gradient(180deg, #070F1F 0%, #0B162C 52%, #112240 100%);
+}
+
+.techlearn-surface-soft {
+  background: radial-gradient(ellipse 46% 34% at 86% 46%, rgba(6, 182, 212, 0.075), transparent 70%),
+    radial-gradient(ellipse 42% 32% at 12% 68%, rgba(37, 99, 235, 0.055), transparent 68%),
+    #F4F7FB;
+}
+
+.techlearn-surface-ai {
+  background: radial-gradient(ellipse 46% 36% at 82% 48%, rgba(124, 58, 237, 0.085), transparent 70%),
+    radial-gradient(ellipse 42% 34% at 14% 66%, rgba(6, 182, 212, 0.06), transparent 68%),
+    #F4F7FB;
+}
+
+.techlearn-surface-ar {
+  background: radial-gradient(ellipse 46% 36% at 84% 50%, rgba(6, 182, 212, 0.075), transparent 70%),
+    radial-gradient(ellipse 40% 32% at 14% 68%, rgba(37, 99, 235, 0.045), transparent 66%),
+    #FFFFFF;
+}
+
+.techlearn-fade-soft-to-white {
+  background: radial-gradient(ellipse 44% 32% at 85% 44%, rgba(37, 99, 235, 0.055), transparent 68%),
+    linear-gradient(180deg, #F4F7FB 0%, #F4F7FB 76%, #FFFFFF 100%);
+}
+
+.techlearn-surface-plans {
+  background: radial-gradient(ellipse 46% 38% at 50% 50%, rgba(6, 182, 212, 0.065), rgba(37, 99, 235, 0.03) 48%, transparent 74%),
+    #FFFFFF;
+}
+
+.techlearn-fade-diff-to-white {
+  background: radial-gradient(ellipse 44% 32% at 14% 46%, rgba(124, 58, 237, 0.055), transparent 68%),
+    linear-gradient(180deg, #F4F7FB 0%, #F4F7FB 80%, #FFFFFF 100%);
+}
+
+.techlearn-surface-contact {
+  background: radial-gradient(ellipse 42% 32% at 16% 46%, rgba(37, 99, 235, 0.06), transparent 68%),
+    radial-gradient(ellipse 40% 30% at 86% 54%, rgba(6, 182, 212, 0.055), transparent 68%),
+    #F4F7FB;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -133,7 +133,7 @@ export function ContactSection({ preselectedService, onOpenPrivacy }: ContactSec
   return (
     <section
       id="contacto"
-      className="border-t border-slate-200/80 bg-[#F4F7FB] py-20 sm:py-24"
+      className="techlearn-surface-contact relative pb-16 pt-12 sm:pb-20 sm:pt-16"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">

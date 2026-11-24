@@ -5,7 +5,7 @@ import { MediaFrame } from './MediaFrame';
 
 export function ProblemSection() {
   return (
-    <section className="bg-white py-20 sm:py-24">
+    <section className="relative bg-white pb-12 pt-14 sm:pb-14 sm:pt-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <p className="text-sm font-semibold text-[#2563EB]">El problema que resolvemos</p>
@@ -62,6 +62,11 @@ export function ProblemSection() {
             </div>
           </div>
         </div>
+
+        <div
+          aria-hidden="true"
+          className="mt-14 h-px w-full bg-gradient-to-r from-transparent via-slate-200/90 to-transparent sm:mt-16"
+        />
       </div>
     </section>
   );
