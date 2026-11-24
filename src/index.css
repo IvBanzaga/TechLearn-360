@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #070F1F;
+  --color-navy-900: #0B162C;
+  --color-navy-800: #132342;
+  --color-navy-700: #1D345E;
+  --color-electric-600: #1D4ED8;
+  --color-electric-500: #2563EB;
+  --color-electric-400: #3B82F6;
+  --color-turquoise-500: #06B6D4;
+  --color-turquoise-400: #22D3EE;
+  --color-ai-600: #6D28D9;
+  --color-ai-500: #7C3AED;
+  --color-ai-400: #8B5CF6;
+  --color-surface-50: #F4F7FB;
+  --color-surface-100: #E8EFF7;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5rem;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+.techlearn-hero-gradient {
+  background: radial-gradient(circle at 82% 18%, rgba(6, 182, 212, 0.12), transparent 46%),
+    radial-gradient(circle at 12% 80%, rgba(37, 99, 235, 0.08), transparent 45%),
+    linear-gradient(180deg, #FFFFFF 0%, #F4F7FB 100%);
+}
+
+.techlearn-vr-gradient {
+  background: radial-gradient(circle at 75% 22%, rgba(6, 182, 212, 0.16), transparent 42%),
+    radial-gradient(circle at 18% 78%, rgba(124, 58, 237, 0.15), transparent 44%),
+    linear-gradient(160deg, #070F1F 0%, #0B162C 52%, #132342 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

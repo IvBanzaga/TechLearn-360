@@ -1,0 +1,6 @@
+{
+  "name": "TechLearn 360",
+  "description": "Plataforma digital de formación y asistencia tecnológica con inteligencia artificial, realidad aumentada y experiencia inmersiva para Meta Quest 3S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
