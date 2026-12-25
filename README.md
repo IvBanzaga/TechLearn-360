@@ -19,9 +19,9 @@
 
 ### 🚀 Proyecto desplegado
 
-[![Ver proyecto desplegado en Vercel](https://img.shields.io/badge/Ver_Demo_en_Vivo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/tenerifedev/metaquest)
+[![Ver proyecto desplegado en Vercel](https://img.shields.io/badge/Ver_Demo_en_Vivo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://metaquest-two.vercel.app/)
 
-> 🔗 **Enlace directo al despliegue:** [https://vercel.com/tenerifedev/metaquest](https://vercel.com/tenerifedev/metaquest)
+> 🔗 **Enlace directo al despliegue:** [https://metaquest-two.vercel.app/](https://metaquest-two.vercel.app/)
 
 ![Vista principal del entorno inmersivo TechLearn 360](./src/assets/images/hero_vr_learning_workspace_1795459363216.jpg)
 
