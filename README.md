@@ -17,12 +17,19 @@
 
 **TechLearn 360** es una plataforma digital de formación y asistencia tecnológica que combina una landing page moderna, un **Aula 3D navegable en pantalla completa («Aula TechLearn 360»)** construida con **React, TypeScript y Three.js / WebXR**, y una arquitectura base en **Unity 6 + OpenXR** preparada para evolucionar hacia una aplicación autónoma para **Meta Quest 3S**.
 
+### 🚀 Proyecto desplegado
+
+[![Ver proyecto desplegado en Vercel](https://img.shields.io/badge/Ver_Demo_en_Vivo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/tenerifedev/metaquest)
+
+> 🔗 **Enlace directo al despliegue:** [https://vercel.com/tenerifedev/metaquest](https://vercel.com/tenerifedev/metaquest)
+
 ![Vista principal del entorno inmersivo TechLearn 360](./src/assets/images/hero_vr_learning_workspace_1795459363216.jpg)
 
 ---
 
 ## Índice
 
+- [Proyecto desplegado](#-proyecto-desplegado)
 - [Descripción general](#descripción-general)
 - [Galería visual del proyecto](#galería-visual-del-proyecto)
 - [Experiencia VR: Aula TechLearn 360](#experiencia-vr-aula-techlearn-360)
